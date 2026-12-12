@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta name="google-site-verification" content="-WKYFryPS2ibggHj_i1Zxv1xXe98FnyD35Ml4DLr1Qc">
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mangal to KrutiDev: How the Conversion Works</title>
+<meta name="description" content="A clear guide to converting Mangal Hindi text to KrutiDev 010, explaining Unicode, fonts and the checks to make before you use the result.">
+<style>body{font-family:system-ui,Arial,sans-serif;line-height:1.6;color:#222;max-width:760px;margin:0 auto;padding:20px}h1{font-size:1.9rem;line-height:1.25}h2{font-size:1.3rem;margin-top:2rem}table{border-collapse:collapse;width:100%;margin:1rem 0}th,td{border:1px solid #bbb;padding:8px;text-align:left}th{background:#f2f2f2}.note{background:#f6f6f6;border-left:4px solid #666;padding:12px}code{font-family:monospace}</style>
+</head>
+<body>
+<h1>Mangal to KrutiDev: How the Conversion Works</h1>
+<p>Mangal is a familiar name in Hindi typing, especially in government offices and older versions of Windows and Word. Many documents were typed in Mangal, and many people still describe their Hindi text as Mangal text. That can cause confusion when a legacy system asks for KrutiDev, because Mangal and KrutiDev are not the same kind of thing.</p>
+<p>Mangal is a Unicode font. It displays Unicode Devanagari. KrutiDev is a legacy encoding that stores Hindi as remapped ASCII. Converting Mangal to KrutiDev therefore means changing the encoding of Unicode text, not changing a font in the usual sense.</p>
+<h2>Mangal Is Unicode, Not KrutiDev</h2>
+<p>When Hindi is typed in Mangal, the computer stores Devanagari code points. The same text displays in Kokila, Nirmala UI and Noto Sans Devanagari, because those fonts also use Unicode. Changing the font from Mangal to Nirmala UI does not change the stored characters.</p>
+<p>KrutiDev is different. It stores भारत as <code>Hkkjr</code>, and that sequence only displays as Hindi when the Kruti Dev 010 font is installed. Without the font, the text looks like random English letters. That is the key difference to keep in mind when you convert.</p>
+<p>Use a <a href="https://unicodekruti.com/mangal-to-krutidev-converter/">Mangal to KrutiDev converter</a> for this task. It reads the Unicode characters behind the Mangal display and produces the KrutiDev equivalent.</p>
+<h2>How to Convert Mangal Text to KrutiDev</h2>
+<ol>
+<li><strong>Confirm the text is really Mangal Unicode.</strong> If it displays correctly on a phone, in a browser or in Google Docs without a special font, it is almost certainly Unicode.</li>
+<li><strong>Copy the text from its source.</strong> That might be Word, Google Docs, WhatsApp or a government portal. Paste it into the converter as plain Hindi text.</li>
+<li><strong>Convert a short sample first.</strong> Check one paragraph in Word with Kruti Dev 010 applied before you convert a longer document.</li>
+<li><strong>Check the short i matra and reph.</strong> In KrutiDev, the short i matra is typed before the consonant, and reph is typed after the syllable. Unicode stores them differently, so these are worth a careful look.</li>
+<li><strong>Convert the rest in sections.</strong> Keep the Mangal original beside the KrutiDev output so you can compare them.</li>
+<li><strong>Apply Kruti Dev 010 in the receiving file.</strong> Select the pasted text in Word, change the font to Kruti Dev 010, and read the passage as Hindi.</li>
+</ol>
+<h2>Examples</h2>
+<table>
+<tr><th>Mangal / Unicode</th><th>KrutiDev</th><th>What changes</th></tr>
+<tr><td>भारत</td><td>Hkkjr</td><td>Encoding changes, language stays the same</td></tr>
+<tr><td>हिन्दी</td><td>fgUnh</td><td>Matra order changes in storage</td></tr>
+<tr><td>कार्य</td><td>dk;Z</td><td>Reph position changes in storage</td></tr>
+<tr><td>शिक्षा</td><td>f'k{kk</td><td>Conjunct needs a visual check</td></tr>
+</table>
+<p>These examples help you recognise correct output. If a common word looks different in Word after you apply the font, compare it with the original before you continue.</p>
+<h2>Common Mistakes to Avoid</h2>
+<p>One common mistake is to change the font in Word from Mangal to Kruti Dev 010 without converting the text. That does not work, because the characters underneath are still Unicode. The result is a jumble of Latin letters, not Hindi.</p>
+<p>Another mistake is to assume that all legacy fonts behave like KrutiDev. Devlys, Chanakya and Shree-Lipi use separate mappings. If your source used one of those fonts, it will not convert correctly with a KrutiDev method. Check the source font first.</p>
+<div class="note"><p><strong>Remember:</strong> Mangal, Kokila and Nirmala UI are all Unicode fonts. The source font name does not affect the conversion result, as long as the text itself is Unicode.</p></div>
+<h2>Frequently Asked Questions</h2>
+<h3>Is Mangal to KrutiDev the same as Unicode to KrutiDev?</h3>
+<p>Yes, in practical terms. Mangal is a Unicode font, so converting Mangal text to KrutiDev is a Unicode to KrutiDev conversion.</p>
+<h3>Why does the KrutiDev output look like English?</h3>
+<p>Because KrutiDev stores Hindi as ASCII characters. It only displays as Hindi when Kruti Dev 010 is installed and applied. Without the font, you see the stored letters.</p>
+<h3>Can I use the result on a phone?</h3>
+<p>Not in the same way as Unicode. KrutiDev output needs the font on the device that reads it. Unicode text, by contrast, works on Android and iPhone without extra setup.</p>
+<h3>What should I do if a word looks wrong?</h3>
+<p>Stop and compare it with the Mangal original. Check matras, reph and conjuncts first. If several words look wrong, test a short passage again and confirm that the source was Unicode before you repeat the whole document.</p>
+<p>Once you understand that Mangal is Unicode, the conversion becomes much clearer. You are not changing the language, and you are not simply changing a font. You are changing how the same Hindi words are stored, so that a legacy system can read them.</p>
+</body>
+</html>
