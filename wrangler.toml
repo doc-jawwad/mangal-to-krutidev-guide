@@ -1,5 +1,5 @@
 name = "mangal-to-krutidev-guide"
-compatibility_date = "2026-12-12"
+compatibility_date = "2026-12-13"
 
 [assets]
 directory = "./public"
